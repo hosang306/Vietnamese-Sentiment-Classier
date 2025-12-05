@@ -1,0 +1,12 @@
+[
+  {"text": "Hôm nay tôi thật sự rất vui", "sentiment": "POSITIVE"},
+  {"text": "Món ăn này dở quá", "sentiment": "NEGATIVE"},
+  {"text": "Tạm được", "sentiment": "NEUTRAL"},
+  {"text": "Tôi ko hài lòng với dịch vụ", "sentiment": "NEGATIVE"},
+  {"text": "Sản phẩm tuyệt vời, cảm ơn!", "sentiment": "POSITIVE"},
+  {"text": "Không có gì đặc biệt", "sentiment": "NEUTRAL"},
+  {"text": "Rất tệ, sẽ không mua nữa", "sentiment": "NEGATIVE"},
+  {"text": "Quá đã, rất thích", "sentiment": "POSITIVE"},
+  {"text": "Ổn", "sentiment": "NEUTRAL"},
+  {"text": "Dịch vụ quá kém", "sentiment": "NEGATIVE"}
+]
